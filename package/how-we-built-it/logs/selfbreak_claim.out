@@ -1,0 +1,7 @@
+OPT 2.163640512710692172
+AR(v_k) max 1.0000000000003182745 min 1.0000000000001125174
+dense scan (4000 reserves in (0, 3 v_1]) max AR 0.99999999999291875675 at r = 0.516754973
+AR(1e6) = 0.999999000002
+AR(V) = 1.0  AR(V/2) = 0.999999999999
+virtual value constant -v q/(1-q) below v for every Tri buyer: True
+ratio OPT/max(AR at top, max AR(v_k), dense max) = 2.1636405127100035405

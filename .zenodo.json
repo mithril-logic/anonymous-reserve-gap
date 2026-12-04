@@ -1,0 +1,18 @@
+{
+  "title": "Myerson vs. anonymous reserve: an 11-buyer regular instance with certified OPT/AR >= 2.16364051271",
+  "description": "An explicit 11-buyer instance of independent regular (triangular) value distributions with exact rational parameters, for which the optimal (Myerson) revenue is at least 2.1636405127100035 times the revenue of the second-price auction with the best anonymous reserve, certified with exact rational and rigorous interval arithmetic and a standard-library checker. The instance extends the equalisation-chain construction of Jin, Lu, Tang and Xiao (arXiv:1804.00480, ratio about 2.1596). Code is MIT licensed; text and data are CC BY 4.0.",
+  "creators": [
+    {"name": "lordmaster (mithril-logic)"}
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "mechanism design",
+    "optimal auctions",
+    "anonymous reserve",
+    "Myerson auction",
+    "revenue gap",
+    "certificate"
+  ]
+}

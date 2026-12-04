@@ -1,0 +1,6 @@
+max AR upper bound: [1.000000000000318274459537 +/- 4.41e-25]
+certified ratio OPT/AR >= [2.163640512710003540504930 +/- 2.03e-25]
+two methods overlap on every AR(v_k): True
+ratio >= 2.1600: True
+ratio > 2.16310706 (PR #811 certified): True
+CERT_OK

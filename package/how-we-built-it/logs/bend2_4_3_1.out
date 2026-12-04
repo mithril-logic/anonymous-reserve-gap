@@ -1,0 +1,11 @@
+chain n=4 OPT 2.159605607 ; PWL-encoded start ratio 2.159605327
+iter 0 ratio 2.159605616 best 2.159605616
+iter 1 ratio 0.000000000 best 2.159605616
+iter 2 ratio 0.000000000 best 2.159605616
+iter 3 ratio 0.000000000 best 2.159605616
+iter 4 ratio 0.000000000 best 2.159605616
+iter 5 ratio 2.154010079 best 2.159605616
+FINAL ratio(grid-opt) 2.159605616 ; dense-grid ratio 2.159605616
+  xs [0.2918 0.6459 1.    ] slopes [ 1.85123 -0.76275 -0.76275] R1 0.0
+  xs [0.61378 0.80689 1.     ] slopes [ 0.97002 -1.54157 -1.54157] R1 0.0
+  xs [1. 1. 1.] slopes [  0.72306   0.72306 -97.78465] R1 0.723061

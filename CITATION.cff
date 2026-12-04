@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this instance or its certificate, please cite this repository and Jin, Lu, Tang and Xiao (arXiv:1804.00480)."
+title: "Myerson vs. anonymous reserve: an 11-buyer regular instance with certified OPT/AR >= 2.16364051271"
+version: "1.0"
+date-released: "2026-12-04"
+url: "https://github.com/mithril-logic/anonymous-reserve-gap"
+repository-code: "https://github.com/mithril-logic/anonymous-reserve-gap"
+license: ["MIT", "CC-BY-4.0"]
+authors:
+  - name: "lordmaster (mithril-logic)"
+    alias: mithril-logic
+    website: "https://github.com/mithril-logic"
+keywords: ["mechanism design", "optimal auctions", "anonymous reserve", "Myerson auction", "revenue gap", "certificate"]
+references:
+  - type: article
+    title: "Tight Revenue Gaps among Simple Mechanisms"
+    authors:
+      - family-names: Jin
+        given-names: Yaonan
+      - family-names: Lu
+        given-names: Pinyan
+      - family-names: Tang
+        given-names: Zhihao Gavin
+      - family-names: Xiao
+        given-names: Tao
+    year: 2019
+    identifiers:
+      - type: other
+        value: "arXiv:1804.00480"

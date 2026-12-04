@@ -1,0 +1,33 @@
+== hr2
+buyers (incl. Tri(inf)): 2
+OPT exact: 2 ~ 2.0
+AR(v_1): A=1.0000000000000000000  B=1.0000000000000000000  overlap=True
+max AR upper bound: 1.000000000000000000000000
+certified ratio OPT/AR >= 2.000000000000000000000000
+two methods overlap on every AR(v_k): True
+ratio >= 2.1600: False
+ratio > 2.16310706 (PR #811 certified): False
+CERT_OK
+== jltx3
+buyers (incl. Tri(inf)): 3
+OPT exact: 175484977560157/82152867000000 ~ 2.13607855657864
+AR(v_1): A=[1.0000000000000000000 +/- 1e-24]  B=[1.0000000000000000000 +/- 1e-24]  overlap=True
+AR(v_2): A=[1.0000015000034431340 +/- 1.42e-20]  B=[1.0000015000034431340 +/- 1.42e-20]  overlap=True
+max AR upper bound: [1.000001500003443133985869 +/- 3.80e-25]
+certified ratio OPT/AR >= [2.136075352458256677690330 +/- 1.83e-26]
+two methods overlap on every AR(v_k): True
+ratio >= 2.1600: False
+ratio > 2.16310706 (PR #811 certified): False
+CERT_OK
+== jltx4
+buyers (incl. Tri(inf)): 4
+OPT exact: 539901330301/250000000000 ~ 2.159605321204
+AR(v_1): A=[0.99999351578002244669 +/- 8.87e-22]  B=[0.99999351578002244669 +/- 8.87e-22]  overlap=True
+AR(v_2): A=[0.99999018135176248415 +/- 2.74e-21]  B=[0.99999018135176248415 +/- 2.74e-21]  overlap=True
+AR(v_3): A=[1.0000063436004582211 +/- 2.58e-20]  B=[1.0000063436004582211 +/- 2.58e-20]  overlap=True
+max AR upper bound: [1.000006343600458221125721 +/- 4.11e-25]
+certified ratio OPT/AR >= [2.159591621617599536091627 +/- 2.93e-25]
+two methods overlap on every AR(v_k): True
+ratio >= 2.1600: False
+ratio > 2.16310706 (PR #811 certified): False
+CERT_OK
